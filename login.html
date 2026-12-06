@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In — ShopEase</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="auth">
+  <div class="top-bar">
+    Free standard shipping on orders over $100 • Use code <strong>EASE15</strong> for 15% off
+  </div>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand-logo" aria-label="ShopEase Home">
+        <span class="brand-badge">S</span>
+        <span>Shop<span class="accent">Ease</span></span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Shop</a></li>
+          <li><a href="index.html#categories">Categories</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <form class="nav-search-form" data-nav-search role="search">
+          <input type="search" placeholder="Search products..." aria-label="Search products" />
+          <button type="submit" aria-label="Submit search">🔍</button>
+        </form>
+        <a href="wishlist.html" class="icon-btn" aria-label="Wishlist">
+          ♡<span class="count-badge" data-wishlist-count>0</span>
+        </a>
+        <a href="cart.html" class="icon-btn" aria-label="Shopping Cart">
+          🛒<span class="count-badge" data-cart-count>0</span>
+        </a>
+        <a href="profile.html" class="icon-btn" aria-label="Account Profile">👤</a>
+        <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="auth-card">
+          <span class="section-tag">Demo Account</span>
+          <h1 style="font-size: 1.7rem; font-weight: 800; margin-bottom: 6px;">Sign In to ShopEase</h1>
+          <p style="font-size: 0.86rem; color: var(--muted-grey); margin-bottom: 18px;">
+            Demo authentication uses browser LocalStorage for portfolio preview purposes only.
+          </p>
+          <div id="authAlert" style="display: none;"></div>
+          <form id="loginForm" novalidate>
+            <div class="form-group">
+              <label for="loginEmail">Email Address</label>
+              <input type="email" id="loginEmail" class="input-control" required placeholder="you@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="loginPassword">Password</label>
+              <div class="password-wrap">
+                <input type="password" id="loginPassword" class="input-control" required placeholder="Enter password" />
+                <button type="button" class="password-toggle" data-target="loginPassword">Show</button>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Sign In</button>
+          </form>
+          <p style="text-align: center; font-size: 0.9rem; margin-top: 18px; color: var(--muted-grey);">
+            New to ShopEase? <a href="register.html" style="color: var(--coral); font-weight: 700;">Create an account</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" style="color: #FFFDFB; margin-bottom: 12px;">
+            <span class="brand-badge">S</span>
+            <span>Shop<span class="accent">Ease</span></span>
+          </a>
+          <p style="font-size: 0.9rem; color: #CCCCCC; max-width: 300px;">
+            A warm, modern shopping destination for everyday essentials, fashion, footwear, tech, and home living.
+          </p>
+          <div class="social-links" aria-label="Social Media Links">
+            <a href="index.html" aria-label="Instagram">IG</a>
+            <a href="index.html" aria-label="X / Twitter">X</a>
+            <a href="index.html" aria-label="YouTube">YT</a>
+            <a href="index.html" aria-label="Pinterest">PI</a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Shop All Products</a></li>
+            <li><a href="about.html">About ShopEase</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="profile.html">My Account</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Customer Support</h4>
+          <ul>
+            <li><a href="contact.html">Help &amp; FAQ</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="wishlist.html">Saved Wishlist</a></li>
+            <li><a href="login.html">Sign In / Register</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Shopping Policies</h4>
+          <ul>
+            <li><a href="about.html">30-Day Easy Returns</a></li>
+            <li><a href="about.html">Shipping &amp; Delivery</a></li>
+            <li><a href="about.html">Privacy &amp; Demo Notice</a></li>
+            <li><a href="about.html">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 ShopEase. All rights reserved.</span>
+        <span>Built with HTML5, CSS3 &amp; Vanilla JavaScript</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/checkout.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>
